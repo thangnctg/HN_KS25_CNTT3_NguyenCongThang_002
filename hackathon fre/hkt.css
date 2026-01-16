@@ -1,0 +1,119 @@
+body {
+    margin: 0;
+    background-color: #faf8f3;
+}
+/*phan head*/
+.headd{
+    background-color: black;
+    height: 79px;
+}
+
+.headdd p {
+   display: inline-block;
+   color: white;
+   padding: 1%;
+   position: relative;
+   left: 500px;
+}
+
+.headdd p:hover{
+    background-color: #b93838;
+    border-radius: 10px;
+    border-color: white;
+    border-width: 10px;
+}
+
+/*cam nang lap trinh*/
+.banner1 {
+    background-color:#b93838;
+    height: 362px;
+    position:relative;
+    bottom: 27px;
+
+}
+
+.banner1 h1 {
+    color: white;
+    text-align: center;
+    position: relative;
+    top:100px;
+    font-size: 250%;
+}
+
+.banner1 p{
+    color: #ffcc00;
+    text-align: center;
+    position: relative;
+    top: 100px;
+    font-size: 130%;
+}
+
+.dangkituvan {
+    background-color: black;
+    color: white;
+    position: relative;
+    top:100px;
+    padding:1%;
+    border-radius: 10px;
+    display: inline-block;
+    left:680px;
+    content: normal;
+}
+
+.dangkituvan:hover{
+    background-color: white;
+}
+   
+
+/*banner2*/
+.banner2 {
+    background-color: white;
+    position: relative;
+    display: inline-block;
+    left:200px;
+    padding: 2%;
+}
+
+.banner2 p{
+    font-size:120%;
+}
+
+/*banner3*/
+.banner3 {
+    background-color: white;
+    position: relative;
+    display: inline-block;
+    left:380px;
+    padding: 2%;
+    margin-top: 30px;
+}
+
+
+/*banner4*/
+.banner4 {
+    background-color: white;
+    position: relative;
+    display: block;
+   
+}
+
+/*banner5*/
+.banner5{
+    background-color: white;
+    position: relative;
+    display:inline-block;
+    margin-top: 30px;
+    
+}
+
+
+/*footer*/
+.foott {
+    background-color: black;
+    padding: 30px;
+   
+}
+.foott p{
+    color:white;
+    text-align: center;
+}
